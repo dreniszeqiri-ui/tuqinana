@@ -1,0 +1,38 @@
+<index.html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Important Message</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      font-size: 28px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Loading...</h1>
+
+<script>
+  setTimeout(() => {
+    document.querySelector("h1").innerText = "System Alert ⚠️";
+  }, 1500);
+
+  setInterval(() => {
+    alert("You have been chosen 🐸");
+  }, 2000);
+</script>
+
+</body>
+</html>
